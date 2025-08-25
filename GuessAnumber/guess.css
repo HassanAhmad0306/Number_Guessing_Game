@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: linear-gradient(120deg, #43cea2, #f06c64, #4facfe);
+    padding: 20px;
+}
+.main-div{
+    border: 2px solid black;
+    max-width: 700px;
+    /* background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad0c4, #fbc2eb);  */
+    background: linear-gradient(90deg, #9bdeac, #f7a3a3, #88c0f2);
+    border-radius: 15px;
+    margin: 5rem auto;
+    padding: 40px 10px;
+    text-align: center;
+}
+#heading{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0.5rem 0rem;
+    font-size: 40px;
+}
+#sub-heading{
+    color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+#form{
+    /* border: 2px solid blue; */
+    max-width: 350px;
+    margin: auto;
+}
+#Inputdisplay{
+    padding: 12px;
+    width:100%;
+    margin: 0.5rem 0rem;
+    font-size: 20px;
+    border-radius: 8px;
+    outline: none;
+    border: none;
+}
+input::placeholder{
+    font-size: 20px;
+}
+button{
+    border: none;
+    padding: 15px 40px;
+    border-radius: 5px;
+    margin: 0.5rem 0rem;
+    background-color: aqua;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+
+button:disabled{
+    cursor: not-allowed;
+}
+
+

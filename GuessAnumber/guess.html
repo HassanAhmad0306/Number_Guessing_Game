@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess a Number</title>
+    <link rel="stylesheet" href="guess.css" />
+  </head>
+  <body>
+    <div class="main-div">
+      <h1 id="heading">Guess the Number</h1>
+      <h4 id="sub-heading">Enter a guess between 0 to 100</h4>
+      <form id="form" action="">
+        <input
+          id="Inputdisplay"
+          type="number"
+          max="100"
+          min="0"
+          placeholder="Enter a Number"
+          required
+        /><br />
+        <button id="submitbtn">Submit</button>
+        <button type="button" id="startbtn" disabled>Restart Game</button>
+      </form>
+      <span id="span1"></span><br />
+      <span id="span2"></span>
+      <span id="span3"></span>
+    </div>
+    <script src="guess.js"></script>
+  </body>
+</html>
